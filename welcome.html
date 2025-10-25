@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Champagne Realty - Tulsa Real Estate Investments</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #a68bff, #5e60ce);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+      color: #e2e2e2;
+    }
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      padding: 1rem;
+      border-bottom: 1px solid #ddd;
+    }
+    nav a {
+      color: #5e60ce;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #2c2e83;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    .section {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+    .section h2 {
+      color: #5e60ce;
+      border-bottom: 2px solid #a68bff;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .contact-info, .office-hours {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .info-card {
+      flex: 1 1 45%;
+      background: #f3f0ff;
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 0.5rem 0;
+    }
+    .info-card h3 {
+      color: #2c2e83;
+      margin-bottom: 0.5rem;
+    }
+    form {
+      display: grid;
+      gap: 1rem;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 0.8rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    button {
+      background: #5e60ce;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #4b4db8;
+    }
+    footer {
+      background: #2c2e83;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Champagne Realty</h1>
+    <p>Your Trusted Partner in Tulsa Real Estate Investments</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#properties">Investment Properties</a>
+    <a href="#contact">Contact</a>
+    <a href="#consultation">Free Consultation</a>
+  </nav>
+
+  <div class="container">
+    <section id="about" class="section">
+      <h2>About Us</h2>
+      <p>Established in 2012, Champagne Realty is a licensed Oklahoma brokerage (OREC) specializing in real estate investments, land acquisitions, and property development in the Tulsa area. Our team brings over 15 years of experience connecting private investors with profitable opportunities.</p>
+    </section>
+
+    <section id="properties" class="section">
+      <h2>Available Investment Properties</h2>
+      <div class="info-card">
+        <h3>North Tulsa Residential Land - 0.9 Acres</h3>
+        <p><strong>Price:</strong> $68,500</p>
+        <p><strong>Zoning:</strong> Residential (R-2)</p>
+        <p><strong>Status:</strong> Ready for development. Clear title, verified through Tulsa County.</p>
+      </div>
+      <div class="info-card">
+        <h3>East Tulsa Commercial Lot - 1.5 Acres</h3>
+        <p><strong>Price:</strong> $120,000</p>
+        <p><strong>Zoning:</strong> Commercial (C-3)</p>
+        <p><strong>Status:</strong> Utility-ready parcel, surveyed and titled.</p>
+      </div>
+      <p>All listings are represented by Champagne Realty, verified with the Oklahoma Real Estate Commission. Legal closing handled through licensed Tulsa real estate attorneys.</p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact & Office Information</h2>
+      <div class="contact-info">
+        <div class="info-card">
+          <h3>Contact Details</h3>
+          <p><strong>Address:</strong> 6308 E 15th St, Tulsa, OK 74112</p>
+          <p><strong>Phone:</strong> (918) 694-1755</p>
+          <p><strong>Email:</strong> champagnerealtytulsa@outlook.com</p>
+        </div>
+        <div class="info-card">
+          <h3>Office Hours</h3>
+          <p>Mon–Sun: 8:00 AM – 9:00 PM</p>
+          <p><strong>Broker License:</strong> Verified with Oklahoma Real Estate Commission</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="consultation" class="section">
+      <h2>Request a Free Consultation</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea rows="4" placeholder="Tell us about your investment interests..." required></textarea>
+        <button type="submit">Submit Request</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 Champagne Realty. Licensed by the Oklahoma Real Estate Commission (OREC). All rights reserved.</p>
+  </footer>
+</body>
+</html>
